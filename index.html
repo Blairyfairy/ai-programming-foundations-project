@@ -6,4 +6,146 @@
 <section id="repository"><div class="eyebrow">04 / Open workflow</div><h2>Inspect, reproduce, extend.</h2><div class="files"><a class="panel file" href="data_workflow.ipynb"><span class="tag">Notebook</span><h3>Python analysis</h3><code>data_workflow.ipynb</code><p>Executed cells, functions and original figures.</p></a><a class="panel file" href="module_summary.pdf"><span class="tag">Academic report</span><h3>Methods & findings</h3><code>module_summary.pdf</code><p>Interpretation, responsible practice and scholarly references.</p></a><a class="panel file" href="titanic.csv"><span class="tag">Source data</span><h3>Passenger records</h3><code>titanic.csv</code><p>Raw dataset used in the notebook.</p></a><a class="panel file" href="requirements.txt"><span class="tag">Environment</span><h3>Dependencies</h3><code>requirements.txt</code><p>Versioned Python packages.</p></a><a class="panel file" href="README.md"><span class="tag">Documentation</span><h3>Run instructions</h3><code>README.md</code><p>Local setup and reproducibility.</p></a><a class="panel file" href="https://github.com/blairyfairy/ai-programming-foundations-project"><span class="tag">Version control</span><h3>Git repository ↗</h3><code>main / development</code><p>Project files, branches and commit history once published.</p></a></div><div class="grid" style="margin-top:16px"><article class="panel"><h3>Run locally</h3><pre>python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-jupyter notebook data_workflow.ipynb</pre><p class="note">Keep the CSV beside the notebook. Restart the kernel and run all cells.</p></article><article class="panel"><h3>Foundation for future AI</h3><p>For machine learning, separate training and evaluation data before fitting preprocessing steps. For neural networks, validate feature encoding, scaling and missing-value handling. Agentic automation could assist with quality checks and documentation, but changes to data and conclusions require human review.</p><p class="note">No predictive model was trained in this project.</p></article></div></section></main><footer>Blair Page · AI Programming Foundations · December 2026<br>Dataset: <a href="https://www.kaggle.com/c/titanic/data">Titanic — Machine Learning from Disaster</a> (packaged training-data copy). Academic references are available in the <a href="module_summary.pdf">written report</a>. Charts on this page reproduce the notebook's descriptive results.</footer><script>window.addEventListener('DOMContentLoaded',()=>{if(!window.Chart)return;Chart.defaults.color='#a4b5c9';Chart.defaults.font.family='system-ui, sans-serif';const opts=(percent,x,y)=>({responsive:true,maintainAspectRatio:false,animation:matchMedia('(prefers-reduced-motion: reduce)').matches?false:{duration:650},plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>percent?`${c.raw.toFixed(1)}% (${c.dataset.counts[c.dataIndex]})`:`${c.raw} passengers`}}},scales:{x:{title:{display:true,text:x},grid:{display:false},ticks:{maxRotation:45}},y:{beginAtZero:true,...(percent?{max:100}:{}),title:{display:true,text:y},grid:{color:'#26384b'},ticks:{callback:v=>percent?v+'%':v}}}});function draw(id,labels,values,colors,counts,percent,x,y){new Chart(document.getElementById(id),{type:'bar',data:{labels,datasets:[{data:values,backgroundColor:colors,borderRadius:percent?6:2,counts,categoryPercentage:percent?.65:1,barPercentage:percent?.8:.95}]},options:opts(percent,x,y)});}draw('classes',['First','Second','Third'],[63,47.3,24.2],['#63e2d1','#4ca7b5','#54738e'],['136 / 216','87 / 184','119 / 491'],true,'Passenger class','Survival (%)');draw('sex',['Female','Male'],[74.2,18.9],['#63e2d1','#54738e'],['233 / 314','109 / 577'],true,'Recorded sex','Survival (%)');draw('ages',Array.from({length:17},(_,i)=>`${i*5}–${i*5+5}`),[40,22,16,86,114,106,95,72,48,41,32,16,15,4,6,0,1],'#63e2d1',[],false,'Age (years; five-year bins)','Passenger count');document.body.classList.add('ready');});</script></body></html>
+jupyter notebook data_workflow.ipynb</pre><p class="note">Keep the CSV beside the notebook. Restart the kernel and run all cells.</p></article><article class="panel"><h3>Foundation for future AI</h3><p>For machine learning, separate training and evaluation data before fitting preprocessing steps. For neural networks, validate feature encoding, scaling and missing-value handling. Agentic automation could assist with quality checks and documentation, but changes to data and conclusions require human review.</p><p class="note">No predictive model was trained in this project.</p></article></div></section></main><footer>Blair Page · AI Programming Foundations · December 2026<br>Dataset: <a href="https://www.kaggle.com/c/titanic/data">Titanic — Machine Learning from Disaster</a> (packaged training-data copy). Academic references are available in the <a href="module_summary.pdf">written report</a>. Charts on this page reproduce the notebook's descriptive results.</footer><script>window.addEventListener('DOMContentLoaded',()=>{if(!window.Chart)return;Chart.defaults.color='#a4b5c9';Chart.defaults.font.family='system-ui, sans-serif';const opts=(percent,x,y)=>({responsive:true,maintainAspectRatio:false,animation:matchMedia('(prefers-reduced-motion: reduce)').matches?false:{duration:650},plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>percent?`${c.raw.toFixed(1)}% (${c.dataset.counts[c.dataIndex]})`:`${c.raw} passengers`}}},scales:{x:{title:{display:true,text:x},grid:{display:false},ticks:{maxRotation:45}},y:{beginAtZero:true,...(percent?{max:100}:{}),title:{display:true,text:y},grid:{color:'#26384b'},ticks:{callback:v=>percent?v+'%':v}}}});function draw(id,labels,values,colors,counts,percent,x,y){new Chart(document.getElementById(id),{type:'bar',data:{labels,datasets:[{data:values,backgroundColor:colors,borderRadius:percent?6:2,counts,categoryPercentage:percent?.65:1,barPercentage:percent?.8:.95}]},options:opts(percent,x,y)});}draw('classes',['First','Second','Third'],[63,47.3,24.2],['#63e2d1','#4ca7b5','#54738e'],['136 / 216','87 / 184','119 / 491'],true,'Passenger class','Survival (%)');draw('sex',['Female','Male'],[74.2,18.9],['#63e2d1','#54738e'],['233 / 314','109 / 577'],true,'Recorded sex','Survival (%)');draw('ages',Array.from({length:17},(_,i)=>`${i*5}–${i*5+5}`),[40,22,16,86,114,106,95,72,48,41,32,16,15,4,6,0,1],'#63e2d1',[],false,'Age (years; five-year bins)','Passenger count');document.body.classList.add('ready');});</script>
+<script>
+(function () {
+  var VIDEO_ID = 'Ah0Ys50CqO8';
+
+  var PLAYER_ID = 'left-floating-player-alexa';
+  var BUTTON_ID = 'left-floating-button-alexa';
+  var STYLE_ID = 'left-floating-player-style-alexa';
+  var OPTIONS_ID = 'left-floating-video-options-alexa';
+
+  var VIDEO_OPTIONS = [{ id: VIDEO_ID, label: "Play video" }];
+
+  var activeVideoId = VIDEO_ID;
+  var activeVideoTitle = VIDEO_OPTIONS[0].label;
+  var EMBED_BASE = 'https://www.youtube.com/embed/';
+
+  function buildSrc(muted) {
+    return EMBED_BASE + activeVideoId +
+      '?autoplay=1' +
+      '&mute=' + (muted ? '1' : '0') +
+      '&controls=1' +
+      '&playsinline=1' +
+      '&rel=0' +
+      '&modestbranding=1' +
+      '&enablejsapi=1';
+  }
+
+  function removeOld() {
+    ['left-floating-player-alexa','left-floating-button-alexa','left-floating-player-style-alexa','left-floating-video-options-alexa'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) el.parentNode.removeChild(el);
+    });
+  }
+
+  function injectStyle() {
+    var style = document.createElement('style');
+    style.id = STYLE_ID;
+
+    style.innerHTML =
+      '#' + PLAYER_ID + '{position:fixed!important;left:20px!important;bottom:78px!important;width:260px!important;height:150px!important;z-index:2147483000!important;border-radius:12px!important;overflow:hidden!important;background:#000!important;box-shadow:0 10px 25px rgba(0,0,0,.6)!important;display:none!important;}' +
+      '#' + PLAYER_ID + '.open{display:block!important;}' +
+      '#' + OPTIONS_ID + '{position:fixed!important;left:20px!important;bottom:236px!important;width:260px!important;z-index:2147483002!important;display:none!important;grid-template-columns:1fr!important;gap:6px!important;padding:8px!important;border-radius:12px!important;background:rgba(23,14,32,.84)!important;border:1px solid rgba(240,239,244,.28)!important;box-shadow:0 10px 25px rgba(0,0,0,.50)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;box-sizing:border-box!important;max-height:44vh!important;overflow-y:auto!important;overscroll-behavior:contain!important;}' +
+      '#' + OPTIONS_ID + '.open{display:grid!important;}' +
+      '#' + OPTIONS_ID + ' button{width:100%!important;box-sizing:border-box!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:10px!important;padding:6px 7px!important;background:rgba(255,255,255,.12)!important;color:#fff!important;font:700 10.5px/1.18 Inter,system-ui,sans-serif!important;text-align:left!important;cursor:pointer!important;white-space:normal!important;overflow-wrap:anywhere!important;box-shadow:none!important;}' +
+      '#' + OPTIONS_ID + ' button.active,#' + OPTIONS_ID + ' button:hover{background:rgba(158,130,156,.42)!important;}' +
+      '#' + PLAYER_ID + ' iframe{width:100%!important;height:100%!important;border:0!important;display:block!important;background:#000!important;}' +
+      '#' + BUTTON_ID + '{position:fixed!important;left:20px!important;bottom:20px!important;width:52px!important;height:52px!important;z-index:2147483001!important;border-radius:50%!important;border:1px solid rgba(240,239,244,.35)!important;background:rgba(58,62,59,.72)!important;color:#fff!important;cursor:pointer!important;font-size:1.15rem!important;font-weight:700!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 8px 20px rgba(0,0,0,.45)!important;backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important;touch-action:manipulation!important;}' +
+      '#' + BUTTON_ID + ':hover{background:rgba(158,130,156,.34)!important;transform:translateY(-2px)!important;}' +
+      '@media(max-width:640px){#' + PLAYER_ID + '{left:12px!important;bottom:72px!important;width:calc(100vw - 24px)!important;height:calc((100vw - 24px) * .5625)!important;}#' + OPTIONS_ID + '{left:12px!important;bottom:calc(72px + ((100vw - 24px) * .5625) + 8px)!important;width:calc(100vw - 24px)!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;padding:7px!important;max-height:38vh!important;}#' + OPTIONS_ID + ' button{font-size:9.5px!important;line-height:1.12!important;padding:6px!important;}#' + BUTTON_ID + '{left:12px!important;bottom:12px!important;}}';
+
+    document.head.appendChild(style);
+  }
+
+  function createPlayer() {
+    removeOld();
+    injectStyle();
+
+    var player = document.createElement('div');
+    player.id = PLAYER_ID;
+
+    var options = document.createElement('div');
+    options.id = OPTIONS_ID;
+
+    var button = document.createElement('button');
+    button.id = BUTTON_ID;
+    button.type = 'button';
+
+    var state = 'closed';
+
+    function setButton() {
+      if (state === 'closed') button.innerHTML = '▶';
+      if (state === 'muted') button.innerHTML = '🔊';
+      if (state === 'playing') button.innerHTML = '🔇';
+      if (state === 'stopped') button.innerHTML = '✕';
+
+      button.setAttribute('aria-label', activeVideoTitle);
+      button.setAttribute('title', activeVideoTitle);
+    }
+
+    function pauseOtherYouTubeFrames() {
+      document.querySelectorAll('iframe[src*="youtube.com/embed/"], iframe[src*="youtube-nocookie.com/embed/"]').forEach(function (frame) {
+        try {
+          frame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+        } catch (e) {}
+      });
+    }
+
+    function loadIframe(muted) {
+      pauseOtherYouTubeFrames();
+      player.innerHTML =
+        '<iframe src="' + buildSrc(muted) + '" title="' + activeVideoTitle.replace(/"/g, '&quot;') + '" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
+    }
+
+
+    button.addEventListener('click', function(e){
+      e.preventDefault();
+      e.stopPropagation();
+
+      if(state === 'closed') {
+        state = 'muted';
+        player.classList.add('open');
+        loadIframe(true);
+        setButton();
+        return;
+      }
+
+      if(state === 'muted') {
+        state = 'playing';
+        loadIframe(false);
+        setButton();
+        return;
+      }
+
+      if(state === 'playing') {
+        state = 'stopped';
+        player.innerHTML = '';
+        player.classList.add('open');
+        setButton();
+        return;
+      }
+
+      if(state === 'stopped') {
+        state = 'closed';
+        player.innerHTML = '';
+        player.classList.remove('open');
+        setButton();
+      }
+    });
+
+    document.body.appendChild(player);
+    document.body.appendChild(button);
+
+    setButton();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', createPlayer);
+  } else {
+    createPlayer();
+  }
+})();
+</script>
+</body></html>
